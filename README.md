@@ -16,12 +16,11 @@ O projeto possui diferentes endpoints, cada um com seu próprio limite de requis
 
 ## Tecnologias
 
-* Python
-* FastAPI
-* HTML
-* CSS
-* JavaScript
-
+* Python.
+* FastAPI.
+* HTML.
+* CSS.
+* JavaScript.
 
 Este projeto foi desenvolvido como um exercício para entender melhor como funciona o **Rate Limiting**, controle de requisições e identificação de usuários através do endereço IP.
 
